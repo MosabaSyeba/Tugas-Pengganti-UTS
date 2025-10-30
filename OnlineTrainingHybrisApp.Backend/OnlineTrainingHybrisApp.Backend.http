@@ -1,0 +1,6 @@
+@OnlineTrainingHybrisApp.Backend_HostAddress = http://localhost:5170
+
+GET {{OnlineTrainingHybrisApp.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.OnlineTrainingHybrisApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.OnlineTrainingHybrisApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.build.OnlineTrainingHybrisApp.props",
+      "PackagePath": "build\\OnlineTrainingHybrisApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildMultiTargeting.OnlineTrainingHybrisApp.props",
+      "PackagePath": "buildMultiTargeting\\OnlineTrainingHybrisApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildTransitive.OnlineTrainingHybrisApp.props",
+      "PackagePath": "buildTransitive\\OnlineTrainingHybrisApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

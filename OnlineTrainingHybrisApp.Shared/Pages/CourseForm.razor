@@ -1,0 +1,148 @@
+@page "/courseform"
+@page "/courseform/{Id:int}"
+@using OnlineTrainingHybrisApp.Shared.DTOs
+@using OnlineTrainingHybrisApp.Shared.Services
+@inject ICourseService CourseService
+@inject ITrainerService TrainerService
+@inject NavigationManager NavManager
+@inject Microsoft.JSInterop.IJSRuntime JsRuntime
+
+<PageTitle>@(Id == 0 ? "Tambah Course" : "Edit Course")</PageTitle>
+
+<h3>@(Id == 0 ? "Tambah Course Baru" : "Edit Course")</h3>
+
+@* EDIT FORM sekarang menggunakan DTO sebagai model *@
+<EditForm Model="@courseDto" OnValidSubmit="@HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    @* INPUT JUDUL (Wajib ada) *@
+    <div class="mb-3">
+        <label>Judul Course:</label>
+        <InputText @bind-Value="courseDto.Name" class="form-control" />
+        <ValidationMessage For="@(() => courseDto.Name)" />
+    </div>
+
+    @* INPUT DURASI DALAM JAM *@
+    <div class="mb-3">
+        <label>Durasi (Jam):</label>
+        <InputNumber @bind-Value="courseDto.DurationHours" class="form-control" />
+        <ValidationMessage For="@(() => courseDto.DurationHours)" />
+    </div>
+
+    @* INPUT KATEGORI - Menggunakan InputSelect *@
+    <div class="mb-3">
+        <label>Kategori:</label>
+        <InputSelect @bind-Value="courseDto.Category" class="form-select">
+            <option value="">-- Pilih Kategori --</option>
+            <option value="Programming">Programming</option>
+            <option value="Design">Design</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Soft Skill">Soft Skill</option>
+        </InputSelect>
+        <ValidationMessage For="@(() => courseDto.Category)" />
+    </div>
+
+    @* DROPDOWN TRAINER (WAJIB UNTUK FOREIGN KEY) *@
+    <div class="mb-3">
+        <label>Trainer:</label>
+        @* TrainerId adalah properti di DTO *@
+        <InputSelect @bind-Value="courseDto.TrainerId" class="form-select">
+            <option value="0">-- Pilih Trainer --</option>
+            @if (trainers != null)
+            {
+                @foreach (var trainer in trainers)
+                {
+                    <option value="@trainer.Id">@trainer.Name</option>
+                }
+            }
+        </InputSelect>
+        <ValidationMessage For="@(() => courseDto.TrainerId)" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Simpan</button>
+    <a href="/courses" class="btn btn-secondary">Batal</a>
+</EditForm>
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+
+    // MODEL UTAMA sekarang adalah CourseCreateUpdateDto
+    private CourseCreateUpdateDto courseDto = new CourseCreateUpdateDto();
+
+    // LIST TRAINER sekarang menggunakan TrainerDto
+    private IEnumerable<TrainerDto>? trainers;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Muat semua Trainer untuk Dropdown (menggunakan TrainerService)
+        // Pastikan Anda juga membuat TrainerService.cs dan ITrainerService.cs dengan benar.
+        try
+        {
+            trainers = await TrainerService.GetTrainersAsync();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading trainers: {ex.Message}");
+            // Handle error, mungkin tampilkan pesan kepada user
+        }
+
+
+        if (Id != 0)
+        {
+            // Mode EDIT: Ambil data CourseDto
+            var existingCourseDto = await CourseService.GetCourseByIdAsync(Id);
+            if (existingCourseDto != null)
+            {
+                // Konversi CourseDto yang diterima menjadi CourseCreateUpdateDto
+                // agar cocok dengan model EditForm.
+                courseDto = new CourseCreateUpdateDto
+                {
+                    Id = existingCourseDto.Id,
+                    Name = existingCourseDto.Name,
+                    DurationHours = existingCourseDto.DurationHours,
+                    Category = existingCourseDto.Category,
+                    TrainerId = existingCourseDto.TrainerId
+                };
+            }
+        }
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        // Validasi tambahan: Pastikan Trainer dipilih (TrainerId > 0)
+        if (courseDto.TrainerId == 0)
+        {
+            await JsRuntime.InvokeVoidAsync("alert", "Pilih Trainer sebelum menyimpan!");
+            return;
+        }
+
+        bool success;
+
+        if (Id == 0)
+        {
+            // Mode ADD (POST): Kirim CourseCreateUpdateDto
+            success = await CourseService.CreateCourseAsync(courseDto);
+        }
+        else
+        {
+            // Mode EDIT (PUT): Kirim CourseCreateUpdateDto
+            // Mengirimkan Id bersama DTO
+            success = await CourseService.UpdateCourseAsync(Id, courseDto);
+        }
+
+        if (success)
+        {
+            NavManager.NavigateTo("/courses"); // Kembali ke halaman list
+        }
+        else
+        {
+            await JsRuntime.InvokeVoidAsync("alert", $"Gagal menyimpan data. Cek Service dan Controller Anda.");
+        }
+    }
+}
+
+
+
+cour

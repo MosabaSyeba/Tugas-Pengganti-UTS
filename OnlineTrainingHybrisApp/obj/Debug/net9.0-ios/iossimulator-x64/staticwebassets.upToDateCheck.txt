@@ -1,0 +1,4 @@
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp\wwwroot\index.html
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp\wwwroot\app.css
+wwwroot\app.css
+wwwroot\index.html

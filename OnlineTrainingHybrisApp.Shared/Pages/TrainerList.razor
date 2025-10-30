@@ -1,0 +1,124 @@
+@page "/trainers"
+@inject NavigationManager NavManager
+@inject ITrainerService TrainerService
+@inject Microsoft.JSInterop.IJSRuntime JSRuntime
+@using OnlineTrainingHybrisApp.Shared.DTOs
+@using OnlineTrainingHybrisApp.Shared.Services
+
+<PageTitle>Daftar Trainer</PageTitle>
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h3>Daftar Trainer</h3>
+    <button class="btn btn-primary" @onclick="NavigateToAdd">
+        <i class="oi oi-plus"></i> Tambah Trainer
+    </button>
+</div>
+
+@if (trainers == null)
+{
+    <p class="text-info"><em>Loading data Trainer...</em></p>
+}
+else if (!trainers.Any())
+{
+    <div class="alert alert-warning">Belum ada data Trainer. Silakan tambahkan satu!</div>
+}
+else
+{
+    <table class="table table-striped table-hover shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Nama Trainer</th>
+                <th>Sertifikasi</th>
+                <th>Tahun Pengalaman</th>
+                <th>Jumlah Course</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainer in trainers)
+            {
+                <tr>
+                    <td>@trainer.Id</td>
+                    <td>@trainer.Name</td>
+                    <td>@trainer.Certification</td>
+                    <td>@trainer.ExperienceYears</td>
+                    <td><span class="badge bg-secondary">@trainer.CoursesCount</span></td>
+                    <td>
+                        <!-- Navigasi ke TrainerForm/{Id} -->
+                        <button class="btn btn-sm btn-info me-2" @onclick="() => NavigateToEdit(trainer.Id)">Edit</button>
+                        <!-- Hapus -->
+                        <button class="btn btn-sm btn-danger" @onclick="() => DeleteTrainer(trainer.Id)">Hapus</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    // Menggunakan DTO (TrainerDto) alih-alih Model (Trainer)
+    private IEnumerable<TrainerDto>? trainers;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadTrainers();
+    }
+
+    // Mengambil data menggunakan Service yang sudah diinjeksi
+    private async Task LoadTrainers()
+    {
+        try
+        {
+            // Panggil service
+            trainers = await TrainerService.GetTrainersAsync();
+        }
+        catch (HttpRequestException ex)
+        {
+            Console.WriteLine($"Error loading trainers: {ex.Message}");
+            // Menampilkan list kosong jika ada error koneksi API
+            trainers = Enumerable.Empty<TrainerDto>();
+        }
+    }
+
+    // Navigasi ke Form Tambah
+    private void NavigateToAdd()
+    {
+        // Mengarahkan ke rute TrainerForm tanpa Id
+        NavManager.NavigateTo("/trainerform");
+    }
+
+    // Navigasi ke Form Edit
+    private void NavigateToEdit(int id)
+    {
+        // Mengarahkan ke rute TrainerForm dengan Id
+        NavManager.NavigateTo($"/trainerform/{id}");
+    }
+
+    // Fungsi Delete menggunakan Service
+    private async Task DeleteTrainer(int id)
+    {
+        // Penggunaan confirm() untuk konfirmasi penghapusan
+        var confirmed = await JSRuntime.InvokeAsync<bool>("confirm", $"Yakin ingin menghapus Trainer ID {id} beserta semua Coursenya? Aksi ini tidak bisa dibatalkan.");
+
+        if (confirmed)
+        {
+            // Panggil service DeleteTrainerAsync
+            var success = await TrainerService.DeleteTrainerAsync(id);
+            if (success)
+            {
+                // Penggunaan alert() untuk notifikasi sukses
+                await JSRuntime.InvokeVoidAsync("alert", $"Trainer ID {id} berhasil dihapus!");
+                await LoadTrainers(); // Muat ulang data setelah penghapusan
+            }
+            else
+            {
+                // Penggunaan alert() untuk notifikasi gagal
+                await JSRuntime.InvokeVoidAsync("alert", $"Gagal menghapus Trainer ID {id}. Trainer mungkin masih terikat pada course.");
+            }
+        }
+    }
+
+    // NOTE: Fungsi SearchTrainers dan searchTerm dihilangkan
+    // karena tidak ada endpoint 'api/Trainers/search' di Controller yang kita buat.
+}

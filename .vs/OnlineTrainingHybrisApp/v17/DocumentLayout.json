@@ -1,0 +1,391 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\pages\\trainerlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\pages\\trainerlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\pages\\trainerform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\pages\\trainerform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\pages\\courselist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\pages\\courselist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\services\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\services\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\pages\\courseform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\pages\\courseform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\dtos\\coursecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\dtos\\coursecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EC05613-A829-4531-B141-8FD3EE61B811}|OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EC05613-A829-4531-B141-8FD3EE61B811}|OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.csproj|solutionrelative:onlinetraininghybrisapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp\\onlinetraininghybrisapp.shared\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05888DF8-68E7-43BB-B4A8-7A8F2A590BC7}|OnlineTrainingHybrisApp.Shared\\OnlineTrainingHybrisApp.Shared.csproj|solutionrelative:onlinetraininghybrisapp.shared\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp.backend\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp.backend\\controllers\\coursecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp.backend\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\pemrogramanmobile_640\\onlinetraininghybrisapp.backend\\data\\trainingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TrainersController.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Controllers\\TrainersController.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Backend\\Controllers\\TrainersController.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Controllers\\TrainersController.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Backend\\Controllers\\TrainersController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwGsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:57:53.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "..\\OnlineTrainingHybrisApp.Backend\\Program.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp.Backend\\Program.cs",
+              "RelativeToolTip": "..\\OnlineTrainingHybrisApp.Backend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:43:08.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CourseControler.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Controllers\\CourseControler.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Backend\\Controllers\\CourseControler.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Controllers\\CourseControler.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Backend\\Controllers\\CourseControler.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAA8wIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T18:26:06.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Backend\\Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Backend\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:59:33.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainerList.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\TrainerList.razor",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Pages\\TrainerList.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\TrainerList.razor",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Pages\\TrainerList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T20:08:28.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainerForm.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\TrainerForm.razor",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Pages\\TrainerForm.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\TrainerForm.razor",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Pages\\TrainerForm.razor",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T10:49:57.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Services\\CourseService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\CourseService.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Services\\CourseService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAnwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:12:29.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TrainingDbContext.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Data\\TrainingDbContext.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Backend\\Data\\TrainingDbContext.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Backend\\Data\\TrainingDbContext.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Backend\\Data\\TrainingDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwCEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:45:36.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\ICourseService.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Services\\ICourseService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\ICourseService.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Services\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:14:10.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainerService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\TrainerService.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Services\\TrainerService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\TrainerService.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Services\\TrainerService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:13:07.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITrainerService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\ITrainerService.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Services\\ITrainerService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Services\\ITrainerService.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Services\\ITrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:14:55.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseList.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\CourseList.razor",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Pages\\CourseList.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\CourseList.razor",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Pages\\CourseList.razor",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAqwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T20:09:07.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrainerCreateUpdateDto.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:58:43.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Pages\\Home.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\Home.razor",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T20:10:48.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrainerDTO.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerDTO.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerDTO.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerDTO.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\DTOs\\TrainerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:58:21.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourseForm.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\CourseForm.razor",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Pages\\CourseForm.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Pages\\CourseForm.razor",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Pages\\CourseForm.razor",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T20:10:17.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseCreateUpdateDto.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:58:07.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseDTO.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\CourseDTO.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\DTOs\\CourseDTO.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\DTOs\\CourseDTO.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\DTOs\\CourseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:57:42.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp\\MauiProgram.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp\\MauiProgram.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:44:19.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwCIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T20:21:21.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Models\\Course.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Models\\Course.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:40:50.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "OnlineTrainingHybrisApp.Shared\\Models\\Trainer.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\OnlineTrainingHybrisApp\\OnlineTrainingHybrisApp.Shared\\Models\\Trainer.cs",
+              "RelativeToolTip": "OnlineTrainingHybrisApp.Shared\\Models\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:36:42.665Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 938,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

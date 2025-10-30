@@ -1,0 +1,141 @@
+﻿@page "/"
+@using OnlineTrainingHybrisApp.Shared.Models
+@inject HttpClient Http
+@inject NavigationManager NavManager 
+
+<PageTitle>Online Training App</PageTitle>
+
+<div class="text-center p-5 bg-light rounded-3 shadow-sm mb-5">
+    <h1 class="display-4">Selamat Datang di Online English Training!</h1>
+    <p class="lead">Kelola semua Course dan Trainer Bahasa Inggris Anda.</p>
+    
+    @* --- KOLOM PENCARIAN GLOBAL (REDIRECT) --- *@
+    <div class="input-group my-4 mx-auto" style="max-width: 600px;">
+        <input type="text" 
+               class="form-control form-control-lg" 
+               placeholder="Cari Course atau Trainer di sini..."
+               @bind="homeSearchTerm"
+               @onkeyup="HandleSearchKey" />
+        <button class="btn btn-primary btn-lg" @onclick="NavigateToSearch">Cari</button>
+    </div>
+    
+    <hr class="my-4">
+    <a href="/courses" class="btn btn-primary">Lihat Semua Course</a>
+</div>
+
+<div class="row">
+    @* --- Bagian Ringkasan Course --- *@
+    <div class="col-md-6">
+        <h3 class="mb-3">🔥 Course Terbaru</h3>
+        @if (latestCourses == null)
+        {
+            <p><em>Memuat data kursus...</em></p>
+        }
+        else if (!latestCourses.Any())
+        {
+            <p>Belum ada kursus yang terdaftar.</p>
+        }
+        else
+        {
+            <ul class="list-group">
+                @foreach (var course in latestCourses)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <strong>@course.Title</strong> <span class="badge bg-info text-dark">@course.Level</span>
+                            <br /><small class="text-muted">Diajarkan oleh: @course.Trainer?.Name</small>
+                        </div>
+                        <span class="badge bg-success rounded-pill">@course.Price.ToString("C0")</span>
+                    </li>
+                }
+            </ul>
+        }
+    </div>
+
+    @* --- Bagian Ringkasan Trainer --- *@
+    <div class="col-md-6">
+        <h3 class="mb-3">⭐ Trainer Berpengalaman</h3>
+        @if (topTrainers == null)
+        {
+            <p><em>Memuat data trainer...</em></p>
+        }
+        else if (!topTrainers.Any())
+        {
+            <p>Belum ada trainer yang terdaftar.</p>
+        }
+        else
+        {
+            <ul class="list-group">
+                @foreach (var trainer in topTrainers)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <strong>@trainer.Name</strong> <span class="badge bg-warning text-dark">@trainer.ExperienceYears Tahun</span>
+                            <br /><small class="text-muted">Sertifikasi: @trainer.Certification</small>
+                        </div>
+                    </li>
+                }
+            </ul>
+        }
+    </div>
+</div>
+
+@code {
+    private List<Course>? allCourses;
+    private List<Course>? latestCourses;
+    private List<Trainer>? topTrainers;
+    private List<Trainer>? allTrainers;
+
+    // Tambahan untuk fitur Search Redirect
+    private string homeSearchTerm = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // 1. Ambil semua Course
+        try
+        {
+            // Pastikan Controller di Backend sudah melakukan INCLUDE Trainer agar relasi terisi
+            allCourses = await Http.GetFromJsonAsync<List<Course>>("api/Courses");
+            latestCourses = allCourses?.OrderByDescending(c => c.Id).Take(3).ToList();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading courses: {ex.Message}");
+        }
+
+        // 2. Ambil semua Trainer
+        try
+        {
+            allTrainers = await Http.GetFromJsonAsync<List<Trainer>>("api/Trainers");
+            topTrainers = allTrainers?.OrderByDescending(t => t.ExperienceYears).Take(3).ToList();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading trainers: {ex.Message}");
+        }
+    }
+    
+    // Fungsi yang dipanggil saat tombol Cari diklik
+    private void NavigateToSearch()
+    {
+        // Jika ada keyword, redirect ke halaman Courses List dengan keyword sebagai parameter
+        if (!string.IsNullOrWhiteSpace(homeSearchTerm))
+        {
+            NavManager.NavigateTo($"/courses?keyword={homeSearchTerm}");
+        }
+        else
+        {
+            // Jika kosong, hanya redirect ke halaman Courses List
+            NavManager.NavigateTo("/courses");
+        }
+    }
+    
+    // Fungsi untuk memicu pencarian saat tombol Enter ditekan
+    private void HandleSearchKey(KeyboardEventArgs e)
+    {
+        if (e.Key == "Enter")
+        {
+            NavigateToSearch();
+        }
+    }
+}

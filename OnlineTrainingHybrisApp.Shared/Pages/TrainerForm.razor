@@ -1,0 +1,124 @@
+@page "/trainerform"
+@page "/trainerform/{Id:int}"
+@using OnlineTrainingHybrisApp.Shared.DTOs
+@using OnlineTrainingHybrisApp.Shared.Services
+@inject ITrainerService TrainerService
+@inject NavigationManager NavManager
+@inject Microsoft.JSInterop.IJSRuntime JsRuntime
+
+<PageTitle>@(Id == 0 ? "Tambah Trainer Baru" : "Edit Trainer")</PageTitle>
+
+<h3>@(Id == 0 ? "Tambah Trainer Baru" : $"Edit Trainer: {trainerDto.Name}")</h3>
+
+@if (isLoading)
+{
+    <p><em>Loading data...</em></p>
+}
+else
+{
+    <!-- Gunakan EditForm untuk validasi dan binding DTO -->
+    <EditForm Model="@trainerDto" OnValidSubmit="@HandleValidSubmit" class="card p-4 shadow-sm">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <!-- INPUT NAMA TRAINER -->
+        <div class="mb-3">
+            <label class="form-label">Nama Trainer:</label>
+            <InputText @bind-Value="trainerDto.Name" class="form-control" />
+            <ValidationMessage For="@(() => trainerDto.Name)" />
+        </div>
+
+        <!-- INPUT SERTIFIKASI -->
+        <div class="mb-3">
+            <label class="form-label">Sertifikasi:</label>
+            <InputText @bind-Value="trainerDto.Certification" class="form-control" />
+            <ValidationMessage For="@(() => trainerDto.Certification)" />
+        </div>
+
+        <!-- INPUT PENGALAMAN TAHUNAN -->
+        <div class="mb-3">
+            <label class="form-label">Pengalaman (Tahun):</label>
+            <InputNumber @bind-Value="trainerDto.ExperienceYears" class="form-control" />
+            <ValidationMessage For="@(() => trainerDto.ExperienceYears)" />
+        </div>
+
+        @* Menampilkan Pesan Error di UI *@
+        @if (!string.IsNullOrEmpty(errorMessage))
+        {
+            <div class="alert alert-danger mt-3">@errorMessage</div>
+        }
+
+        <div class="d-flex justify-content-between mt-4">
+            <a href="/trainers" class="btn btn-secondary">Batal</a>
+            <button type="submit" class="btn btn-success">
+                @(Id == 0 ? "Simpan Trainer Baru" : "Update Trainer")
+            </button>
+        </div>
+    </EditForm>
+}
+
+@code {
+    [Parameter]
+    public int Id { get; set; } = 0; // Default ke 0 untuk mode Tambah
+
+    // MODEL UTAMA
+    private TrainerCreateUpdateDto trainerDto = new TrainerCreateUpdateDto();
+    private bool isLoading = true;
+    private string errorMessage = string.Empty; // Variabel untuk menampung pesan error
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (Id != 0)
+        {
+            // Mode EDIT: Ambil data TrainerDto yang sudah ada
+            var existingTrainerDto = await TrainerService.GetTrainerByIdAsync(Id);
+            if (existingTrainerDto != null)
+            {
+                // Mapping TrainerDto ke TrainerCreateUpdateDto (hanya properti yang dibutuhkan)
+                trainerDto = new TrainerCreateUpdateDto
+                {
+                    Id = existingTrainerDto.Id,
+                    Name = existingTrainerDto.Name,
+                    Certification = existingTrainerDto.Certification,
+                    ExperienceYears = existingTrainerDto.ExperienceYears
+                };
+            }
+            else
+            {
+                // Jika Trainer tidak ditemukan, tampilkan error dan navigasi
+                errorMessage = "Trainer tidak ditemukan. Navigasi kembali ke daftar.";
+                NavManager.NavigateTo("/trainers");
+                return;
+            }
+        }
+        isLoading = false;
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        errorMessage = string.Empty; // Reset error message
+
+        bool success;
+
+        if (Id == 0)
+        {
+            // Mode ADD (POST)
+            success = await TrainerService.CreateTrainerAsync(trainerDto);
+        }
+        else
+        {
+            // Mode EDIT (PUT)
+            success = await TrainerService.UpdateTrainerAsync(Id, trainerDto);
+        }
+
+        if (success)
+        {
+            NavManager.NavigateTo("/trainers"); // Kembali ke halaman list
+        }
+        else
+        {
+            // Tampilkan pesan error di UI, BUKAN alert()
+            errorMessage = $"Gagal menyimpan data Trainer. Periksa kembali koneksi API atau validasi input Anda.";
+        }
+    }
+}

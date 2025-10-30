@@ -1,0 +1,7 @@
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Web.Client\obj\Debug\net9.0\OnlineTrainingHybrisApp.Web.Client.csproj.AssemblyReference.cache
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Web.Client\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Web.Client\obj\Debug\net9.0\OnlineTrainingHybrisApp.Web.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Web.Client\obj\Debug\net9.0\OnlineTrainingHybrisApp.Web.Client.AssemblyInfoInputs.cache
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Web.Client\obj\Debug\net9.0\OnlineTrainingHybrisApp.Web.Client.AssemblyInfo.cs
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Web.Client\obj\Debug\net9.0\OnlineTrainingHybrisApp.Web.Client.csproj.CoreCompileInputs.cache
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Web.Client\obj\Debug\net9.0\OnlineTrainingHybrisApp.Web.Client.MvcApplicationPartsAssemblyInfo.cache

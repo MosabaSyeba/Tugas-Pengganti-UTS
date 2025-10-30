@@ -1,0 +1,11 @@
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\OnlineTrainingHybrisApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\OnlineTrainingHybrisApp.Shared.AssemblyInfoInputs.cache
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\OnlineTrainingHybrisApp.Shared.AssemblyInfo.cs
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\OnlineTrainingHybrisApp.Shared.csproj.CoreCompileInputs.cache
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\bin\Debug\net9.0\OnlineTrainingHybrisApp.Shared.deps.json
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\bin\Debug\net9.0\OnlineTrainingHybrisApp.Shared.dll
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\bin\Debug\net9.0\OnlineTrainingHybrisApp.Shared.pdb
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\OnlineTrainingHybrisApp.Shared.dll
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\refint\OnlineTrainingHybrisApp.Shared.dll
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\OnlineTrainingHybrisApp.Shared.pdb
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0\ref\OnlineTrainingHybrisApp.Shared.dll

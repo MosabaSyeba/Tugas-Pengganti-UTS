@@ -1,0 +1,11 @@
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\actool\_PartialAppManifest.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\actool\_BundleResourceWithLogicalName.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\actool\_ProcessedImageAssetsPath.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\ibtool\_ProcessedInterfaceDefinitionsPath.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\copySceneKitAssets\_ProcessedSceneKitAssetsPath.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\collada\_ProcessedColladaAssetsPath.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\atlas\_ProcessedTextureAtlasesPath.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\coremlc\_PartialAppManifest.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\coremlc\_BundleResourceWithLogicalName.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\_ProcessedBundleResourcesPath.items
+C:\PemrogramanMobile_640\OnlineTrainingHybrisApp\OnlineTrainingHybrisApp.Shared\obj\Debug\net9.0-ios\_ProcessedContentPath.items
